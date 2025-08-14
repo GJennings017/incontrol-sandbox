@@ -1,0 +1,6 @@
+environment:
+  name: prod
+  project: incontrolsystems-sandbox-51
+  validation-type: prod
+  selected:
+  - modules/

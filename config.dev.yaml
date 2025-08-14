@@ -1,0 +1,6 @@
+environment:
+  name: dev
+  project: incontrolsystems-sandbox-51
+  validation-type: dev
+  selected:
+  - modules/
